@@ -17,7 +17,7 @@ La connessione avviene tramite la creazione di un **Socket**, ossia un metodo ch
 ### Classi ServerTCP
 * ServerTCP
 * socketWorker
-* MessageManager.java
+* GestoreMex.java
 
 ## Funzionamento
 
