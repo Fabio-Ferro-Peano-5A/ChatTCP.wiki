@@ -28,8 +28,6 @@ La scrittura dei messaggi viene gestita grazie alle due classi **PrintWriter** e
 
 La classe **Listener** utilizzando il metodo Run(), si occupa di gestire i flussi di caratteri provenienti dal Server.
 
-Se l'utente vuole uscire dalla chat, basta che invia come messaggio "exit" ed esso uscirà dalla connessione con il Server.
-
 Il Server attende le richieste di collegamento da parte dei client che vengono gestite con la creazione di un socket per ogni connessione di un client. I socket per la gestione dei collegamenti sono gestiti dalla classe **SocketWorker** che grazie alle interfacce MessageReceived e SendMessage, gestisce i collegamenti dei vari client. 
 
 Il Server richiede all'utente la porta sulla quale deve rimanere in ascolto dalle eventuali connessioni dei client. La comunicazione con i client viene gestita creando un socket attraverso la classe **ServerSocket**.
