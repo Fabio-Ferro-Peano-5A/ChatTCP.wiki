@@ -1,7 +1,7 @@
 # Chat TCP 
 
 ***
-In classe abbiamo sviluppato un programma che ci permette di realizzare una chat attraverso l'uso del protocollo **TCP**, ossia un protocollo che si occupa della trasmissione dei pacchetti in modo affidabile e di semplificare la comunicazione dati all'interno di una rete tra mittente e destinatario, questa comunicazione rimane attiva anche in assenza di scambio di dati e viene esplicitamente chiusa quando non è più necessaria.
+In classe abbiamo sviluppato un programma che ci permette di realizzare una chat attraverso l'uso del protocollo **TCP**, ossia un protocollo che si occupa della trasmissione dei pacchetti in modo affidabile e di semplificare la comunicazione dati all'interno di una rete tra mittente e destinatario, questa comunicazione rimane attiva anche in assenza di scambio di dati e viene chiusa quando non è più necessaria.
 
 Il codice ci permette di collegare più client, con un unico server,che comunicano scambiandosi messaggi come in una chat. Il codice è stato scritto tramite l'ambiente di sviluppo **Netbeans**, utilizzando il linguaggio di programmazione **Java**.
 
