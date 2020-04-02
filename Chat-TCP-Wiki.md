@@ -5,7 +5,7 @@ In classe abbiamo sviluppato un programma che ci permette di realizzare una chat
 
 Il codice ci permette di collegare più client, con un unico server,che comunicano scambiandosi messaggi come in una chat. Il codice è stato scritto tramite l'ambiente di sviluppo **Netbeans**, utilizzando il linguaggio di programmazione **Java**.
 
-La connessione avviene tramite la creazione di un **Socket**, ossia un canale di comunicazione tra un client e un socket,  e viene identificato da un indirizzo IP e da una porta.
+La connessione avviene tramite la creazione di un **Socket**, ossia un canale di comunicazione tra un client e un server,  e viene identificato da un indirizzo IP e da una porta.
 
 ##  Classi utilizzate
 
